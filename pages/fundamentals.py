@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 import os
+from io import BytesIO
 
 import sys
 from pathlib import Path
@@ -121,28 +122,6 @@ def format_financial_table(table):
 # =========================
 
 download_col1, download_col2, _ = st.columns([1, 1, 5])
-
-with download_col1:
-    if os.path.exists("fundamentals.csv"):
-        with open("fundamentals.csv", "rb") as file:
-            st.download_button(
-                label="⬇ Fundamentals CSV",
-                data=file,
-                file_name="fundamentals.csv",
-                mime="text/csv",
-                use_container_width=True
-            )
-
-with download_col2:
-    if os.path.exists("forecast.csv"):
-        with open("forecast.csv", "rb") as file:
-            st.download_button(
-                label="⬇ Forecast CSV",
-                data=file,
-                file_name="forecast.csv",
-                mime="text/csv",
-                use_container_width=True
-            )
 
 
 # =========================
@@ -645,6 +624,7 @@ if run_screen:
     # Reset industry comparison when a new screen is run
     st.session_state.peer_selected_metrics = []
     st.session_state.peer_selected_stats = ["Value"]
+
 
 
 
@@ -1658,7 +1638,21 @@ if st.session_state.screen_result is not None:
                     .apply(highlight_peer_table, axis=0)
                     .format(format_financial_table(display_table))
                 )
-            
+
+
+            # DOWNLOAD COMPANIES TABLE AS CSV
+            csv_data = display_table.to_csv(index=False).encode("utf-8-sig")
+
+            st.download_button(
+                label="⬇ CSV",
+                data=csv_data,
+                file_name="filtered_companies.csv",
+                mime="text/csv",
+                use_container_width=False,
+                key="download_companies_csv",
+                type="secondary"
+            )
+                        
 
             company_table_event = st.dataframe(
                 styled_peer_table,
