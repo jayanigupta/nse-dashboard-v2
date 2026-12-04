@@ -6,3 +6,8 @@ yfinance
 plotly
 nse
 playwright
+requests
+numpy
+scipy
+statsmodels
+fpdf2
