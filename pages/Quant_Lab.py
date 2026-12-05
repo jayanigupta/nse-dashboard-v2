@@ -35,6 +35,8 @@ def style(fig, height=380):
 
 @st.cache_data
 def load_csv(file) -> pd.DataFrame:
+    if file.name.lower().endswith((".xlsx", ".xls")):
+        return pd.read_excel(file)
     try:
         df = pd.read_csv(file, sep=None, engine="python", encoding="utf-8-sig")
     except UnicodeDecodeError:
@@ -146,7 +148,7 @@ st.caption("Upload any CSV to run descriptive statistics, correlations, regressi
 
 upload = st.file_uploader(
     "Upload CSV",
-    type=["csv", "txt", "tsv"]
+    type=["csv", "txt", "tsv", "xlsx", "xls"]
 )
 
 if upload is None:

@@ -11,3 +11,4 @@ numpy
 scipy
 statsmodels
 fpdf2
+xlrd
