@@ -53,7 +53,7 @@ def load_csv(file) -> pd.DataFrame:
         if nums.notna().sum() >= 0.9 * filled:
             df[col] = nums.astype(float)
             continue
-        # ISO dates first, then day-first (Indian format)
+        
         dates = pd.to_datetime(text, errors="coerce", format="ISO8601")
         if dates.notna().sum() < 0.9 * filled:
             dates = pd.to_datetime(text, errors="coerce", format="mixed", dayfirst=True)
@@ -147,18 +147,36 @@ st.title("📐 Quant Lab")
 st.caption("Upload any CSV to run descriptive statistics, correlations, regressions and time-series tests.")
 
 upload = st.file_uploader(
-    "Upload CSV",
-    type=["csv", "txt", "tsv", "xlsx", "xls"]
+    "Upload CSV or Excel files",
+    type=["csv", "txt", "tsv", "xlsx", "xls"],
+    accept_multiple_files=True
 )
 
-if upload is None:
-    st.info("Upload a file to begin.")
+if not upload:
+    st.info("Upload one or more files to begin.")
     st.stop()
 
 try:
-    df = load_csv(upload)
+    frames = []
+
+    for file in upload:
+        file_df = load_csv(file)
+
+        if file_df is None or file_df.empty:
+            st.warning(f"Skipping empty file: {file.name}")
+            continue
+
+        file_df["_Source File"] = file.name
+        frames.append(file_df)
+
+    if not frames:
+        st.error("No valid data found in uploaded files.")
+        st.stop()
+
+    df = pd.concat(frames, ignore_index=True, sort=False)
+
 except Exception as exc:
-    st.error(f"Could not read this file: {exc}")
+    st.error(f"Could not read uploaded files: {exc}")
     st.stop()
 
 # Make sure the DataFrame exists before using it
