@@ -185,7 +185,7 @@ DEEPAKFERT,Deepak Fertilisers & Petrochemicals Corp. Ltd.,No,No,Yes,No,No,Yes,Ye
 DEEPAKNTR,Deepak Nitrite Ltd.,No,No,Yes,No,No,Yes,Yes
 DELHIVERY,Delhivery Ltd.,No,No,Yes,No,No,Yes,Yes
 DEVYANI,Devyani International Ltd.,No,No,Yes,No,No,Yes,Yes
-DHOOTTRANS,Dhoot Transmission Ltd.,No,No,No,No,No,No,Yes
+DHOOTTRANS,Dhoot Transmission Ltd.,No,No,No,No,No,Yes,Yes
 DIACABS,Diamond Power Infrastructure Ltd.,No,No,Yes,No,No,No,Yes
 DIVISLAB,Divi's Laboratories Ltd.,No,Yes,Yes,No,No,No,No
 DIXON,Dixon Technologies (India) Ltd.,No,No,Yes,Yes,Yes,No,No
@@ -274,6 +274,7 @@ GRSE,Garden Reach Shipbuilders & Engineers Ltd.,No,No,Yes,No,No,Yes,Yes
 GRWRHITECH,Garware Hi-Tech Films Ltd.,No,No,Yes,No,No,No,Yes
 GSFC,Gujarat State Fertilizers & Chemicals Ltd.,No,No,Yes,No,No,No,Yes
 GUJALKALI,Gujarat Alkalies & Chemicals Ltd.,No,No,Yes,No,No,No,No
+GUJENERGY,GUJARAT ENERGY Ltd.,No,No,No,No,No,No,Yes
 GVT&D,GE Vernova T&D India Ltd.,No,No,Yes,Yes,Yes,No,No
 HAL,Hindustan Aeronautics Ltd.,No,Yes,Yes,No,No,No,No
 HAPPSTMNDS,Happiest Minds Technologies Ltd.,No,No,Yes,No,No,No,Yes
@@ -287,7 +288,7 @@ HDBFS,HDB Financial Services Ltd.,No,No,Yes,Yes,No,No,No
 HDFCAMC,HDFC Asset Management Company Ltd.,No,Yes,Yes,No,No,No,No
 HDFCBANK,HDFC Bank Ltd.,Yes,Yes,Yes,No,No,No,No
 HDFCLIFE,HDFC Life Insurance Company Ltd.,Yes,Yes,Yes,No,No,No,No
-HEGAM,HEG Advanced Materials Ltd.,No,No,Yes,No,No,Yes,Yes
+HEGAM,HEG Advanced Materials Ltd.,No,No,Yes,No,No,No,Yes
 HERITGFOOD,Heritage Foods Ltd.,No,No,Yes,No,No,No,Yes
 HEROMOTOCO,Hero MotoCorp Ltd.,No,No,Yes,Yes,Yes,No,No
 HEXT,Hexaware Technologies Ltd.,No,No,Yes,Yes,No,No,No
@@ -325,7 +326,6 @@ IMFA,Indian Metals & Ferro Alloys Ltd.,No,No,Yes,No,No,No,Yes
 INDGN,Indegene Ltd.,No,No,Yes,No,No,No,Yes
 INDHOTEL,Indian Hotels Co. Ltd.,No,No,Yes,Yes,Yes,No,No
 INDIACEM,India Cements Ltd.,No,No,Yes,No,No,Yes,Yes
-INDIAGLYCO,India Glycols Ltd.,No,No,Yes,No,No,No,Yes
 INDIAMART,Indiamart Intermesh Ltd.,No,No,Yes,No,No,Yes,Yes
 INDIANB,Indian Bank,No,No,Yes,Yes,Yes,No,No
 INDIGO,InterGlobe Aviation Ltd.,Yes,Yes,Yes,No,No,No,No
@@ -450,6 +450,7 @@ METROPOLIS,Metropolis Healthcare Ltd.,No,No,Yes,No,No,No,Yes
 MFSL,Max Financial Services Ltd.,No,No,Yes,Yes,Yes,No,No
 MGL,Mahanagar Gas Ltd.,No,No,Yes,No,No,Yes,Yes
 MIDHANI,Mishra Dhatu Nigam Ltd.,No,No,Yes,No,No,No,Yes
+MILKYMIST,Milky Mist Dairy Food Ltd.,No,No,Yes,No,No,No,No
 MINDACORP,Minda Corporation Ltd.,No,No,Yes,No,No,Yes,Yes
 MINDSPACE,MINDSPACE BUSINESS PARKS REIT,No,No,No,No,No,No,Yes
 MMTC,MMTC Ltd.,No,No,Yes,No,No,Yes,Yes
